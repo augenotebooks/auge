@@ -1,0 +1,6 @@
+{
+  "name": "AUGE Notebooks — Série Pro",
+  "description": "Potência cinematográfica em alumínio aeroespacial. Conheça os novos Auge Pro 14 e 16 com arquitetura neural X4 e tela Liquid XDR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
